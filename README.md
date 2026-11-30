@@ -14,7 +14,7 @@ O trabalho consiste no desenvolvimento de aplicações de bancos de dados relaci
 Aplicação desenvolvida em Python com Streamlit e PostgreSQL, hospedado na AWS, contemplando as operações CRUD nas tabelas usuário, professor, turma e leciona.
 
 - [Código-fonte](./parte1-crud-relacional)
-- Vídeo demonstrativo: 
+- Vídeo demonstrativo: https://drive.google.com/file/d/1X1jNiE_yzTF3PWeqoR4kI3veQ_RAWmmA/view?usp=sharing
 
 ## Parte 2 — CRUD e Mapeamento MongoDB
 
