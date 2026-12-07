@@ -108,6 +108,6 @@ A aplicação também foi testada com o banco `engenharia_dados` no PostgreSQL h
 
 ## 7. Segurança
 
-Não publique o arquivo `.env`, senhas ou chaves de acesso à AWS. O arquivo `.env.example` serve apenas como modelo de configuração.
+O arquivo `.env.example` serve apenas como modelo de configuração e não possui informações reais.
 
 O campo `senha` do esquema original é destinado ao exercício acadêmico e não possui um mecanismo adequado de armazenamento seguro de senhas. Utilize apenas valores fictícios.
