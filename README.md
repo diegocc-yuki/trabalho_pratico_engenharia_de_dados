@@ -22,8 +22,7 @@ Mapeamento do esquema relacional da universidade para MongoDB e implementação 
 
 - [Código-fonte](./parte2-crud-mongodb)
 - Vídeo demonstrativo: (https://drive.google.com/file/d/1IbUdMOCtvWDhvcD9SnmaG9B4urZx7Xk2/view?usp=sharing)
-- Relatório de mapeamento(./relatorio-mapeamento-mongodb.pdf)
-
+- Relatório de mapeamento(./parte2- Projeto Lógico - NoSQL/relatorio-mapeamento-mongodb.pdf)
 ## Parte 3 — Integração de Dados
 
 Construção de um Data Warehouse em esquema estrela e implementação de pipelines ETL no Apache Hop, utilizando três fontes de dados:
