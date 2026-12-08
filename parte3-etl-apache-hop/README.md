@@ -1,8 +1,3 @@
-# Parte 3 — Integração de dados (Diego e Vinícius)
-
-Projeto integrado de Diego Carvalho e Vinícius Andrade, disciplina Engenharia de Dados (UFS, 2026.2).
-Contém os 24 pipelines, scripts SQL, scripts de preparação dos CSVs da UFS, exportadores MongoDB e testes. O ZIP de entrega inclui os sete CSVs preparados da UFS. Não contém credenciais, configurações locais do Hop ou CSVs extraídos do MongoDB; estes devem ser gerados a partir do banco de origem.
-
 ## Execução no Windows
 1. Preserve o projeto local e os CSVs brutos. Use o projeto Hop existente com as conexões PG_AWS (engenharia_dados) e DW_AWS (dw_universidade). Cadastre o projeto no Hop 2.20.0 usando esta pasta como Home folder. Configure a variável DIR_DADOS com caminho absoluto para dados/preparados. Use PostgreSQL na porta 5432; PG_AWS com usuário professor e DW_AWS com usuário dw_etl, usando as credenciais fornecidas separadamente. Teste e salve as duas conexões.
 2. Execute sql/06_disciplina_fato.sql em dw_universidade como proprietário. Se ainda não existir a estrutura original, siga os scripts 00–03 nas respectivas bases antes disso; não recrie desnecessariamente um DW existente.
