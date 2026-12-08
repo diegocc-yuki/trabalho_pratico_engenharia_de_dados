@@ -1,0 +1,28 @@
+{
+  "database": "engenharia_dados",
+  "collections": {
+    "departamento": {
+      "collection": "departamento",
+      "codigo": "cod_depto",
+      "nome": "nome"
+    },
+    "professor": {
+      "collection": "professor",
+      "matricula": "mat_professor",
+      "cpf": "cpf",
+      "jornada": "tipo_jornada_trabalho",
+      "formacao": "formacao",
+      "lotacao": "departamento"
+    },
+    "usuario": {
+      "collection": "usuario",
+      "cpf": "cpf",
+      "nome": "nome"
+    },
+    "semestre": {
+      "collection": "semestre",
+      "ano": "ano",
+      "periodo": "semestre"
+    }
+  }
+}

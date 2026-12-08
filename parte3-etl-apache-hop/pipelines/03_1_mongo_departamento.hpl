@@ -1,0 +1,164 @@
+<?xml version='1.0' encoding='utf-8'?>
+<pipeline>
+  <info>
+    <name>03_1_mongo_departamento</name>
+    <name_sync_with_filename>Y</name_sync_with_filename>
+    <description>Carrega exportação atual do MongoDB, conforme contrato</description>
+    <extended_description />
+    <pipeline_version>1.0</pipeline_version>
+    <pipeline_type>Normal</pipeline_type>
+    <pipeline_status>0</pipeline_status>
+    <parameters>
+      <parameter>
+        <name>DIR_DADOS</name>
+        <default_value>${PROJECT_HOME}/dados/preparados</default_value>
+        <description>Pasta absoluta dos CSVs preparados</description>
+      </parameter>
+    </parameters>
+    <capture_transform_performance>N</capture_transform_performance>
+    <transform_performance_capturing_delay>1000</transform_performance_capturing_delay>
+    <transform_performance_capturing_size_limit>100</transform_performance_capturing_size_limit>
+  </info>
+  <notepads />
+  <order>
+    <hop>
+      <from>Extrair dados</from>
+      <to>Inserir ou atualizar</to>
+      <enabled>Y</enabled>
+    </hop>
+  </order>
+  <transform>
+    <name>Extrair dados</name>
+    <type>CSVInput</type>
+    <description />
+    <distribute>Y</distribute>
+    <custom_distribution />
+    <copies>1</copies>
+    <partitioning>
+      <method>none</method>
+      <schema_name />
+    </partitioning>
+    <filename>${DIR_DADOS}/mongo_departamento.csv</filename>
+    <filename_field />
+    <rownum_field />
+    <include_filename>N</include_filename>
+    <separator>;</separator>
+    <enclosure>"</enclosure>
+    <header>Y</header>
+    <buffer_size>50000</buffer_size>
+    <lazy_conversion>N</lazy_conversion>
+    <add_filename_result>N</add_filename_result>
+    <parallel>N</parallel>
+    <newline_possible>N</newline_possible>
+    <encoding>UTF-8</encoding>
+    <fields>
+      <field>
+        <name>fonte</name>
+        <type>String</type>
+        <format />
+        <currency />
+        <decimal>.</decimal>
+        <group />
+        <length>-1</length>
+        <precision>-1</precision>
+        <trim_type>both</trim_type>
+      </field>
+      <field>
+        <name>codigo</name>
+        <type>String</type>
+        <format />
+        <currency />
+        <decimal>.</decimal>
+        <group />
+        <length>-1</length>
+        <precision>-1</precision>
+        <trim_type>both</trim_type>
+      </field>
+      <field>
+        <name>nome</name>
+        <type>String</type>
+        <format />
+        <currency />
+        <decimal>.</decimal>
+        <group />
+        <length>-1</length>
+        <precision>-1</precision>
+        <trim_type>both</trim_type>
+      </field>
+      <field>
+        <name>sigla</name>
+        <type>String</type>
+        <format />
+        <currency />
+        <decimal>.</decimal>
+        <group />
+        <length>-1</length>
+        <precision>-1</precision>
+        <trim_type>both</trim_type>
+      </field>
+    </fields>
+    <attributes />
+    <GUI>
+      <xloc>120</xloc>
+      <yloc>160</yloc>
+    </GUI>
+  </transform>
+  <transform>
+    <name>Inserir ou atualizar</name>
+    <type>InsertUpdate</type>
+    <description />
+    <distribute>Y</distribute>
+    <custom_distribution />
+    <copies>1</copies>
+    <partitioning>
+      <method>none</method>
+      <schema_name />
+    </partitioning>
+    <connection>DW_AWS</connection>
+    <commit>500</commit>
+    <update_bypassed>N</update_bypassed>
+    <lookup>
+      <schema>stg</schema>
+      <table>departamento</table>
+      <key>
+        <name>fonte</name>
+        <field>fonte</field>
+        <condition>=</condition>
+        <name2 />
+      </key>
+      <key>
+        <name>codigo</name>
+        <field>codigo</field>
+        <condition>=</condition>
+        <name2 />
+      </key>
+      <value>
+        <name>fonte</name>
+        <rename>fonte</rename>
+        <update>N</update>
+      </value>
+      <value>
+        <name>codigo</name>
+        <rename>codigo</rename>
+        <update>N</update>
+      </value>
+      <value>
+        <name>nome</name>
+        <rename>nome</rename>
+        <update>Y</update>
+      </value>
+      <value>
+        <name>sigla</name>
+        <rename>sigla</rename>
+        <update>Y</update>
+      </value>
+    </lookup>
+    <attributes />
+    <GUI>
+      <xloc>440</xloc>
+      <yloc>160</yloc>
+    </GUI>
+  </transform>
+  <transform_error_handling />
+  <attributes />
+</pipeline>

@@ -32,7 +32,7 @@ Construção de um Data Warehouse em esquema estrela e implementação de pipeli
 - MongoDB;
 - Dados abertos da UFS.
 
-- Arquivos e instruções de execução: a disponibilizar.
+- [Arquivos e instruções de execução](./parte3-etl-apache-hop)
 
 ## Tecnologias utilizadas
 

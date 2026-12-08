@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+.env.*
+!.env.example
+mongo_mapeamento.json
+dados/brutos/*
+!dados/brutos/.gitkeep
+dados/preparados/*
+!dados/preparados/.gitkeep
+metadata/
+logs/
+*.log
+*.pem
+*.key

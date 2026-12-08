@@ -1,0 +1,103 @@
+{
+  "_ajuda": "Para cada campo, lista de nomes de coluna possíveis (já sem acento, minúsculos, com _). Vale o primeiro que existir no CSV. Rode: python preparar_disciplina_fato.py --inspecionar",
+  "componentes": {
+    "codigo": [
+      "codigo",
+      "cod_componente",
+      "codigo_componente"
+    ],
+    "id": [
+      "id_componente",
+      "id_componente_curricular",
+      "id"
+    ],
+    "nome": [
+      "nome",
+      "nome_componente",
+      "componente"
+    ],
+    "creditos": [
+      "cr_total",
+      "creditos",
+      "credito_total",
+      "total_creditos"
+    ],
+    "unidade": [
+      "departamento",
+      "id_unidade",
+      "id_unidade_responsavel",
+      "unidade_responsavel",
+      "unidade"
+    ],
+    "nivel": [
+      "nivel"
+    ]
+  },
+  "turmas": {
+    "id_turma": [
+      "id_turma"
+    ],
+    "componente": [
+      "codigo_componente",
+      "cod_componente",
+      "id_componente",
+      "codigo",
+      "componente"
+    ],
+    "codigo_turma": [
+      "codigo_turma",
+      "turma",
+      "numero_turma",
+      "cod_turma"
+    ],
+    "ano": [
+      "ano"
+    ],
+    "periodo": [
+      "periodo"
+    ],
+    "matriculados": [
+      "matriculados",
+      "qtd_matriculados",
+      "total_matriculados",
+      "numero_matriculados",
+      "vagas_ocupadas"
+    ],
+    "media": [
+      "media",
+      "media_notas",
+      "media_turma"
+    ],
+    "aprovados": [
+      "aprovados",
+      "qtd_aprovados",
+      "total_aprovados"
+    ],
+    "reprovados": [
+      "reprovados",
+      "qtd_reprovados",
+      "total_reprovados"
+    ],
+    "siape": [
+      "siape",
+      "siape_docente",
+      "matricula_docente"
+    ],
+    "docente": [
+      "docentes",
+      "nome_docente",
+      "docente",
+      "nome_professor",
+      "professor"
+    ],
+    "nivel": [
+      "nivel",
+      "nivel_ensino",
+      "nivel_curso",
+      "tipo_ensino"
+    ],
+    "campus": [
+      "campus_turma"
+    ]
+  }
+}
